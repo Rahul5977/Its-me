@@ -26,8 +26,24 @@ dist-ssr
 .env
 .env.local
 
-# Resumes contain personal contact details; keep them out of the public repo
-/Rahul_Raj_Resume_*.pdf
-/resume/
-/Rahul_Raj_CV.*
-/resume_startups/
+# Personal documents: this repo is public, so never commit any of these.
+# Patterns starting with / only match the top level, so site assets in public/ are unaffected.
+
+# Resumes and CVs (any resume* folder, any Rahul_Raj_* file)
+/[Rr]esume*/
+/Rahul[_ ]Raj*
+
+# Government IDs, grade cards, reference forms, onboarding documents
+/id_documents/
+/evalueserveAI/
+
+# Any loose document or phone photo dropped in the top level
+/*.pdf
+/*.doc
+/*.docx
+/*.tex
+/*.heic
+/*.HEIC
+/*.jpg
+/*.jpeg
+/*.png
